@@ -1,0 +1,10 @@
+{
+  "description": "Discover free parks for calisthenics enthusiasts in Chennai with an interactive map, available in multiple languages for easy navigation.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
